@@ -1,0 +1,7 @@
+ManifestFileVersion: 0
+CRC: 3418468847
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: horse
+      Dependencies: {}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="duck" size="10.000000 10.000000" />
+    <ImageTarget name="elephant" size="10.000000 5.000000" />
+    <ImageTarget name="goat" size="10.000000 7.260101" />
+    <ImageTarget name="cow" size="10.000000 7.800000" />
+    <ImageTarget name="bear" size="10.000000 6.875000" />
+  </Tracking>
+</QCARConfig>
